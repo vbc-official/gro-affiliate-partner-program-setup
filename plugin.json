@@ -1,0 +1,17 @@
+{
+  "name": "gro-affiliate-partner-program-setup",
+  "displayName": "Launching and Governing a Fraud-Safe Affiliate Partner Program (Triển khai và quản trị chương trình đối tác Affiliate chống gian lận)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-affiliate-partner-program-setup",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Launching and Governing a Fraud-Safe Affiliate Partner Program | Triển khai và quản trị chương trình đối tác Affiliate chống gian lận - Xây dựng và vận hành chương trình tiếp thị liên",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-affiliate-partner-program-setup (Triển khai và quản trị chương trình đối tác Affiliate chống gian lận) to my current task",
+    "Validate inputs and checklist for gro-affiliate-partner-program-setup"
+  ]
+}
